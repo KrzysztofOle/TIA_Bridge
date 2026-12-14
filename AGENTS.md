@@ -8,7 +8,7 @@
 
 ## Role instrukcji i hierarchia dokumentów
 
-- [Instrukcja_ChatGPT.md](Instrukcja_ChatGPT.md) określa zasady analizy, planowania, przygotowywania zadań i oceniania wyników. `AGENTS.md` określa zasady wykonawcze obowiązujące CODEX. Dokumenty są komplementarne, nie konkurencyjne.
+- [instrukcja_ChatGPT.md](instrukcja_ChatGPT.md) określa zasady analizy, planowania, przygotowywania zadań i oceniania wyników. `AGENTS.md` określa zasady wykonawcze obowiązujące CODEX. Dokumenty są komplementarne, nie konkurencyjne.
 - Kolejność stosowania w repo: bieżące jawne decyzje użytkownika z zachowaniem bezpieczeństwa → `AGENTS.md` dla wykonania → zatwierdzone ADR i kontrakty → szczegółowe specyfikacje → backlog i notatki. Instrukcje nie zmieniają samym pierwszeństwem zatwierdzonej architektury ani semantyki kontraktu; README jest indeksem i opisem stanu.
 - Jeśli sprzeczność dotyczy architektury, bezpieczeństwa lub semantyki kontraktu, nie rozstrzygaj jej samodzielnie ani przez wybór dokumentu wyżej w hierarchii. Wstrzymaj zależną część pracy; przygotuj raport rozbieżności z dokładnymi odwołaniami, skutkami, wariantami i rekomendacją do decyzji użytkownika. Kontynuuj tylko niezależne prace w zatwierdzonym zakresie.
 
@@ -47,7 +47,7 @@
 - Aktualizuj właściwy kontrakt i jego przykłady; `py -3 scripts/audit_quality.py` musi przejść po zmianie dokumentacji. Przy kodzie dodawaj testy zachowania i wymagane testy awarii, bez pozornych testów odtwarzających implementację.
 - Nie commituj vendor DLL, projektów, backupów, surowych logów, certyfikatów ani credentiali. Commituj tylko wskazane ścieżki, sprawdź staged diff; nigdy `git add .`, `git add -A` ani force push.
 - Nowe skrypty narzędziowe w `scripts/` z instrukcją zależności; wyniki robocze w ignorowanym `.tia-bridge/` lub poza repo. Kod produkcyjny powstaje dopiero w zadaniach implementacyjnych.
-- Po zmianie architektury, workflow CODEX, synchronizacji, autoryzacji, testów lub kryteriów akceptacji albo bezpieczeństwa PLC/HMI obowiązkowo oceń wpływ na obie instrukcje i właściwe ADR/specyfikacje/kontrakty. Sprawdź spójność `AGENTS.md` i `Instrukcja_ChatGPT.md` sekcja po sekcji. Udokumentuj w `Zmiany.md` zakres oceny, decyzję o aktualizacji lub pozostawieniu dokumentów bez zmian oraz uzasadnienie; sam temat zmiany nie wymusza modyfikacji obu instrukcji. Nierozstrzygnięte konflikty obsłuż według powyższej hierarchii, a po zmianach wykonaj kontrolę jakości, odnośników i diffu.
+- Po zmianie architektury, workflow CODEX, synchronizacji, autoryzacji, testów lub kryteriów akceptacji albo bezpieczeństwa PLC/HMI obowiązkowo oceń wpływ na obie instrukcje i właściwe ADR/specyfikacje/kontrakty. Sprawdź spójność `AGENTS.md` i `instrukcja_ChatGPT.md` sekcja po sekcji. Udokumentuj w `Zmiany.md` zakres oceny, decyzję o aktualizacji lub pozostawieniu dokumentów bez zmian oraz uzasadnienie; sam temat zmiany nie wymusza modyfikacji obu instrukcji. Nierozstrzygnięte konflikty obsłuż według powyższej hierarchii, a po zmianach wykonaj kontrolę jakości, odnośników i diffu.
 
 ## Standard commitów Git
 
