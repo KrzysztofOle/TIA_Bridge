@@ -44,3 +44,7 @@ Podaj ID, cel, rezultat, HEAD, ADR, zależności, bramki, pliki, zakres, wyłąc
 
 ## Styl
 - Odpowiadaj po polsku, zachowaj identyfikatory API. Podawaj fakty, źródła, ryzyka, warianty, rekomendację i mierzalne dalsze kroki. Nie deklaruj testu, Apply, commita, push ani merge bez potwierdzenia.
+
+## KB-Central
+
+Przy istotnej pracy search → get, sprawdź źródło i dowody. Origin `krzysztofole/tia_bridge`; stosuj [AGENTS.md](AGENTS.md). 9 RW / 4 RO; publikacja tylko w zakresie dopuszczonym przez właściciela i z właściwym grantem. Deduplikuj, kategoria, przypięte źródło, dry-run → commit → status/readback, guarded SUPERSEDES i feedback wg kontraktu. Bez danych poufnych/klientów i fixture; brak dostępu: PENDING, kontynuuj pracę.
